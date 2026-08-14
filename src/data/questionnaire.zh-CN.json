@@ -1,0 +1,426 @@
+{
+  "version": "1.0.0",
+  "assessment_id": "family_financial_health_mvp",
+  "locale": "zh-CN",
+  "currency": "USD",
+  "title": "家庭财务健康评估",
+  "description": "本问卷用于教育性财务健康评估，不构成投资、保险、税务或法律建议。",
+  "sections": [
+    {
+      "id": "A",
+      "title": "家庭基本情况"
+    },
+    {
+      "id": "B",
+      "title": "家庭财务韧性"
+    },
+    {
+      "id": "C",
+      "title": "现金流与储蓄"
+    },
+    {
+      "id": "D",
+      "title": "债务状况"
+    },
+    {
+      "id": "E",
+      "title": "家庭保险与风险保障"
+    },
+    {
+      "id": "F",
+      "title": "储蓄、退休与规划"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "section": "A",
+      "field": "household_stage",
+      "type": "single_select",
+      "required": true,
+      "scored": false,
+      "label": "目前您的家庭阶段是？",
+      "options": [
+        { "value": "single", "label": "单身" },
+        { "value": "couple", "label": "已婚或与伴侣共同生活" },
+        { "value": "minor_children", "label": "有未成年孩子" },
+        { "value": "caregiver", "label": "需要照顾父母或其他家人" },
+        { "value": "near_or_in_retirement", "label": "临近退休或已经退休" }
+      ]
+    },
+    {
+      "id": "q02",
+      "section": "A",
+      "field": "income_contributors",
+      "type": "single_select",
+      "required": true,
+      "scored": false,
+      "label": "家庭中目前有几位稳定收入贡献者？",
+      "options": [
+        { "value": "none", "label": "没有稳定收入" },
+        { "value": "one", "label": "1位" },
+        { "value": "two", "label": "2位" },
+        { "value": "three_plus", "label": "3位或以上" }
+      ]
+    },
+    {
+      "id": "q03",
+      "section": "A",
+      "field": "top_financial_concerns",
+      "type": "multi_select",
+      "required": true,
+      "scored": false,
+      "label": "您目前最关心哪些财务问题？最多选择三项。",
+      "options": [
+        { "value": "monthly_shortfall", "label": "每月钱不够用" },
+        { "value": "debt", "label": "信用卡或其他债务" },
+        { "value": "emergency_fund", "label": "建立应急储蓄" },
+        { "value": "home_purchase", "label": "购买住房" },
+        { "value": "education", "label": "孩子教育" },
+        { "value": "insurance", "label": "保险保障" },
+        { "value": "investing", "label": "投资理财" },
+        { "value": "retirement", "label": "退休规划" },
+        { "value": "tax", "label": "税务问题" },
+        { "value": "estate", "label": "遗产和受益人安排" }
+      ],
+      "maxSelections": 3
+    },
+    {
+      "id": "q04",
+      "section": "B",
+      "field": "financial_understanding",
+      "type": "single_select",
+      "required": true,
+      "scored": true,
+      "label": "您对家庭的收入、支出、资产和债务了解多少？",
+      "options": [
+        { "value": 0, "label": "完全没有" },
+        { "value": 1, "label": "比较不足" },
+        { "value": 2, "label": "一般" },
+        { "value": 3, "label": "比较好" },
+        { "value": 4, "label": "非常好" }
+      ]
+    },
+    {
+      "id": "q05",
+      "section": "B",
+      "field": "financial_control",
+      "type": "single_select",
+      "required": true,
+      "scored": true,
+      "label": "您觉得自己对短期和长期财务安排有多大控制力？",
+      "options": [
+        { "value": 0, "label": "完全没有" },
+        { "value": 1, "label": "比较不足" },
+        { "value": 2, "label": "一般" },
+        { "value": 3, "label": "比较好" },
+        { "value": 4, "label": "非常好" }
+      ]
+    },
+    {
+      "id": "q06",
+      "section": "B",
+      "field": "unexpected_event_preparedness",
+      "type": "single_select",
+      "required": true,
+      "scored": true,
+      "label": "如果发生失业、重大疾病或家庭紧急事件，您认为家庭准备得怎么样？",
+      "options": [
+        { "value": 0, "label": "完全没有" },
+        { "value": 1, "label": "比较不足" },
+        { "value": 2, "label": "一般" },
+        { "value": 3, "label": "比较好" },
+        { "value": 4, "label": "非常好" }
+      ]
+    },
+    {
+      "id": "q07",
+      "section": "B",
+      "field": "future_financial_confidence",
+      "type": "single_select",
+      "required": true,
+      "scored": true,
+      "label": "您对未来实现财务安全有多大信心？",
+      "options": [
+        { "value": 0, "label": "完全没有" },
+        { "value": 1, "label": "比较不足" },
+        { "value": 2, "label": "一般" },
+        { "value": 3, "label": "比较好" },
+        { "value": 4, "label": "非常好" }
+      ]
+    },
+    {
+      "id": "q08",
+      "section": "B",
+      "field": "income_interruption_months",
+      "type": "single_select",
+      "required": true,
+      "scored": true,
+      "label": "如果家庭主要收入突然停止，现有资金可以维持基本生活多久？",
+      "options": [
+        { "value": 0, "label": "少于1个月" },
+        { "value": 1, "label": "1—3个月" },
+        { "value": 2, "label": "3—6个月" },
+        { "value": 3, "label": "6—12个月" },
+        { "value": 4, "label": "超过12个月" }
+      ]
+    },
+    {
+      "id": "q09",
+      "section": "C",
+      "field": "monthly_net_income",
+      "type": "currency",
+      "required": true,
+      "scored": "derived",
+      "label": "您家庭每月税后总收入大约是多少？",
+      "currency": "USD",
+      "min": 0
+    },
+    {
+      "id": "q10",
+      "section": "C",
+      "field": "monthly_total_expenses",
+      "type": "currency",
+      "required": true,
+      "scored": "derived",
+      "label": "您家庭每月平均总支出是多少？",
+      "currency": "USD",
+      "min": 0
+    },
+    {
+      "id": "q11",
+      "section": "C",
+      "field": "monthly_surplus_band",
+      "type": "single_select",
+      "required": true,
+      "scored": true,
+      "label": "每月支付全部账单以后，通常还剩多少钱？",
+      "options": [
+        { "value": 0, "label": "经常不够，需要借款" },
+        { "value": 1, "label": "基本为零" },
+        { "value": 2, "label": "剩余收入的1%—5%" },
+        { "value": 3, "label": "剩余收入的6%—15%" },
+        { "value": 4, "label": "剩余收入的15%以上" }
+      ]
+    },
+    {
+      "id": "q12",
+      "section": "C",
+      "field": "expense_tracking",
+      "type": "single_select",
+      "required": true,
+      "scored": true,
+      "label": "您是否能够持续记录家庭支出？",
+      "options": [
+        { "value": 0, "label": "完全不记录" },
+        { "value": 1, "label": "偶尔查看银行账户" },
+        { "value": 2, "label": "每月大致计算" },
+        { "value": 3, "label": "使用表格或App记录" },
+        { "value": 4, "label": "有固定预算并定期复查" }
+      ]
+    },
+    {
+      "id": "q13",
+      "section": "C",
+      "field": "emergency_fund_months",
+      "type": "single_select",
+      "required": true,
+      "scored": true,
+      "label": "您的应急资金可以覆盖多少个月的必要支出？",
+      "options": [
+        { "value": 0, "label": "没有应急资金" },
+        { "value": 1, "label": "少于1个月" },
+        { "value": 2, "label": "1—3个月" },
+        { "value": 3, "label": "3—6个月" },
+        { "value": 4, "label": "超过6个月" }
+      ]
+    },
+    {
+      "id": "q14",
+      "section": "C",
+      "field": "emergency_1000_response",
+      "type": "single_select",
+      "required": true,
+      "scored": true,
+      "label": "如果今天出现一笔1,000美元的紧急支出，您会怎样支付？",
+      "options": [
+        { "value": 0, "label": "使用信用卡或借钱" },
+        { "value": 1, "label": "分期付款" },
+        { "value": 2, "label": "从日常生活费用中挤出" },
+        { "value": 3, "label": "使用应急储蓄" },
+        { "value": 4, "label": "可以轻松支付且不影响其他目标" }
+      ]
+    },
+    {
+      "id": "q15",
+      "section": "D",
+      "field": "debt_types",
+      "type": "multi_select",
+      "required": true,
+      "scored": "derived",
+      "label": "您目前有哪些债务？",
+      "options": [
+        { "value": "credit_card", "label": "信用卡" },
+        { "value": "mortgage", "label": "房贷" },
+        { "value": "auto_loan", "label": "车贷" },
+        { "value": "student_loan", "label": "学生贷款" },
+        { "value": "personal_loan", "label": "个人贷款" },
+        { "value": "medical_debt", "label": "医疗债务" },
+        { "value": "business_loan", "label": "商业贷款" },
+        { "value": "none", "label": "没有债务" }
+      ],
+      "validation": {
+        "exclusive_values": ["none"]
+      }
+    },
+    {
+      "id": "q16",
+      "section": "D",
+      "field": "debt_payment_to_income",
+      "type": "single_select",
+      "required": true,
+      "scored": true,
+      "label": "每月债务还款约占家庭税后收入的多少？",
+      "options": [
+        { "value": 0, "label": "超过40%" },
+        { "value": 1, "label": "30%—40%" },
+        { "value": 2, "label": "20%—29%" },
+        { "value": 3, "label": "10%—19%" },
+        { "value": 4, "label": "低于10%或没有债务" }
+      ]
+    },
+    {
+      "id": "q17",
+      "section": "D",
+      "field": "high_interest_debt_status",
+      "type": "single_select",
+      "required": true,
+      "scored": true,
+      "label": "您是否有利率超过10%的债务？",
+      "options": [
+        { "value": 0, "label": "有，而且余额仍在增加" },
+        { "value": 1, "label": "有，只支付最低还款额" },
+        { "value": 2, "label": "有，正在积极偿还" },
+        { "value": 3, "label": "曾经有，已经基本还清" },
+        { "value": 4, "label": "没有" }
+      ]
+    },
+    {
+      "id": "q18",
+      "section": "D",
+      "field": "debt_payoff_plan",
+      "type": "single_select",
+      "required": true,
+      "scored": true,
+      "label": "您是否有明确的债务还款顺序和预计还清日期？",
+      "options": [
+        { "value": 0, "label": "完全没有" },
+        { "value": 1, "label": "知道大致余额，但没有计划" },
+        { "value": 2, "label": "有计划但执行不稳定" },
+        { "value": 3, "label": "有固定还款计划" },
+        { "value": 4, "label": "有清楚的还清日期并持续执行" }
+      ]
+    },
+    {
+      "id": "q19",
+      "section": "E",
+      "field": "life_insurance_status",
+      "type": "single_select",
+      "required": true,
+      "scored": true,
+      "label": "家庭主要收入者目前是否有寿险保障？",
+      "options": [
+        { "value": 0, "label": "没有" },
+        { "value": 1, "label": "不清楚" },
+        { "value": 2, "label": "只有雇主提供的保险" },
+        { "value": 3, "label": "有个人寿险，但不知道是否足够" },
+        { "value": 4, "label": "有个人寿险并定期检查保额" }
+      ]
+    },
+    {
+      "id": "q20",
+      "section": "E",
+      "field": "survivor_support_duration",
+      "type": "single_select",
+      "required": true,
+      "scored": true,
+      "label": "如果主要收入者去世，现有保险和资产可以支持家人多久？",
+      "options": [
+        { "value": 0, "label": "少于1年" },
+        { "value": 1, "label": "1—3年" },
+        { "value": 2, "label": "3—5年" },
+        { "value": 3, "label": "5—10年" },
+        { "value": 4, "label": "足以覆盖主要债务、孩子教育和家庭生活目标" }
+      ]
+    },
+    {
+      "id": "q21",
+      "section": "E",
+      "field": "income_protection_status",
+      "type": "single_select",
+      "required": true,
+      "scored": true,
+      "label": "如果主要收入者因疾病或受伤半年不能工作，家庭是否有收入保障？",
+      "options": [
+        { "value": 0, "label": "完全没有" },
+        { "value": 1, "label": "只能依靠家人或借款" },
+        { "value": 2, "label": "有少量雇主福利" },
+        { "value": 3, "label": "有应急储蓄或伤残收入保险" },
+        { "value": 4, "label": "有完整的收入替代方案" }
+      ]
+    },
+    {
+      "id": "q22",
+      "section": "E",
+      "field": "estate_protection_items",
+      "type": "multi_select",
+      "required": true,
+      "scored": true,
+      "label": "您目前已经完成哪些家庭保护安排？",
+      "options": [
+        { "value": "life_beneficiary_updated", "label": "寿险受益人已经更新" },
+        { "value": "retirement_beneficiary_updated", "label": "退休账户受益人已经更新" },
+        { "value": "will", "label": "有遗嘱" },
+        { "value": "medical_or_financial_poa", "label": "有医疗授权或财务授权" },
+        { "value": "long_term_care_plan", "label": "有长期护理安排" },
+        { "value": "none", "label": "都没有" },
+        { "value": "unsure", "label": "不确定" }
+      ],
+      "validation": {
+        "exclusive_values": ["none", "unsure"]
+      }
+    },
+    {
+      "id": "q23",
+      "section": "F",
+      "field": "savings_investment_rate",
+      "type": "single_select",
+      "required": true,
+      "scored": true,
+      "label": "您家庭目前每月储蓄和投资约占收入多少？",
+      "options": [
+        { "value": 0, "label": "0%或负数" },
+        { "value": 1, "label": "1%—5%" },
+        { "value": 2, "label": "6%—10%" },
+        { "value": 3, "label": "11%—20%" },
+        { "value": 4, "label": "超过20%" }
+      ]
+    },
+    {
+      "id": "q24",
+      "section": "F",
+      "field": "planning_maturity",
+      "type": "single_select",
+      "required": true,
+      "scored": true,
+      "label": "您目前处于哪种财务规划状态？",
+      "options": [
+        { "value": 0, "label": "没有任何财务计划" },
+        { "value": 1, "label": "有一些目标，但没有数字和时间" },
+        { "value": 2, "label": "有退休账户或投资，但没有整体计划" },
+        { "value": 3, "label": "有书面计划，会偶尔检查" },
+        { "value": 4, "label": "有完整计划，并且每年至少检查一次" }
+      ]
+    }
+  ]
+}

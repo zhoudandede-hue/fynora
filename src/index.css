@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@media print {
+  body { background: #fff; }
+  .no-print { display: none !important; }
+  .printable-area { margin: 0 !important; max-width: none !important; }
+  .printable-area > * { break-inside: avoid; }
+}

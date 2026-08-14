@@ -1,0 +1,48 @@
+{
+  "assessmentId": "family_financial_health_mvp",
+  "version": "1.0.0",
+  "locale": "zh-CN",
+  "currency": "USD",
+  "completedAt": "2026-08-03T17:14:00-07:00",
+  "consent": {
+    "saveReport": false,
+    "advisorContact": false,
+    "marketing": false
+  },
+  "answers": {
+    "household_stage": "minor_children",
+    "income_contributors": "two",
+    "top_financial_concerns": [
+      "emergency_fund",
+      "insurance",
+      "retirement"
+    ],
+    "financial_understanding": 2,
+    "financial_control": 2,
+    "unexpected_event_preparedness": 1,
+    "future_financial_confidence": 2,
+    "income_interruption_months": 1,
+    "monthly_net_income": 8000,
+    "monthly_total_expenses": 7200,
+    "monthly_surplus_band": 2,
+    "expense_tracking": 2,
+    "emergency_fund_months": 1,
+    "emergency_1000_response": 2,
+    "debt_types": [
+      "mortgage",
+      "auto_loan",
+      "credit_card"
+    ],
+    "debt_payment_to_income": 2,
+    "high_interest_debt_status": 2,
+    "debt_payoff_plan": 2,
+    "life_insurance_status": 2,
+    "survivor_support_duration": 1,
+    "income_protection_status": 2,
+    "estate_protection_items": [
+      "life_beneficiary_updated"
+    ],
+    "savings_investment_rate": 2,
+    "planning_maturity": 1
+  }
+}

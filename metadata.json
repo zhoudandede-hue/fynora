@@ -1,0 +1,6 @@
+{
+  "name": "家庭财务健康评估 MVP",
+  "description": "基于24项问卷、100分多维度评分体系及AI大模型分析的家庭财务健康评估系统。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
